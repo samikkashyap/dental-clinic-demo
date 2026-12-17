@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ivory Dental Clinic | Gentle, professional dental care</title>
+<meta name="description" content="General, cosmetic, orthodontic and children’s dentistry.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ivory:#fbf9f5;--beige:#f3eee5;--grey:#eef0ef;--teal:#1e5c64;--deep:#133f46;--ink:#263538;--muted:#5d6b6e;--line:#e2ded5;--gold:#a8863f;--shadow:0 10px 30px rgba(30,60,65,.07)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:17px/1.65 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--ivory)}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;color:var(--deep);line-height:1.18}
+h1{font-size:clamp(2.5rem,5vw,4.1rem)}h2{font-size:clamp(2rem,3.4vw,2.7rem)}h3{font-size:1.35rem}
+a{color:var(--teal)}img{width:100%;height:100%;object-fit:cover;display:block}
+.wrap{width:min(1160px,100% - 40px);margin:auto}
+section{padding:92px 0}.grey{background:var(--grey)}.beige{background:var(--beige)}
+.lead{color:var(--muted);max-width:56ch;margin-top:14px}
+.head{margin-bottom:44px}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:1px solid var(--teal);border-radius:6px;padding:12px 24px;font:600 1rem "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--deep)}
+.btn.alt{background:transparent;color:var(--teal)}.btn.alt:hover{background:var(--beige)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:var(--ivory);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:78px}
+.logo{display:flex;align-items:center;gap:10px;font:500 1.4rem Newsreader,serif;color:var(--deep);text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo svg{width:34px}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:6px}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font:inherit}
+.hero{padding:64px 0 80px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.hero .split{grid-template-columns:.9fr 1.1fr}
+.photo{border-radius:10px;overflow:hidden;background:var(--beige);box-shadow:var(--shadow);height:480px}
+.hero .photo{height:560px;border-radius:220px 220px 10px 10px}
+.hero p{font-size:1.15rem;color:var(--muted);margin:22px 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero .trust{font-size:1rem;margin:30px 0 0;border-top:1px solid var(--line);padding-top:18px}
+.facts{margin-top:28px;list-style:none}.facts li{border-top:1px solid var(--line);padding:14px 0}.facts b{display:block;color:var(--deep)}
+.grid{display:grid;gap:22px}.four{grid-template-columns:repeat(4,1fr)}.three{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 24px;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.card svg{width:40px;height:40px;fill:none;stroke:var(--teal);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:16px}
+.card p{color:var(--muted);margin:8px 0 14px}
+summary{cursor:pointer;color:var(--teal);font-weight:600}details p{font-size:.97rem}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px}.why div{border-top:2px solid var(--teal);padding:20px 0 34px}.why p{color:var(--muted);margin-top:6px}
+.doc{padding:0;overflow:hidden}.doc .pic{height:360px;background:var(--grey)}.doc img{object-position:center top}.doc div:last-child{padding:22px 24px}.doc p{margin:4px 0 0}
+blockquote{background:#fff;border-radius:10px;padding:28px;box-shadow:var(--shadow)}
+.stars{color:var(--gold);letter-spacing:3px}blockquote p{margin:12px 0 18px}footer cite,cite{font-style:normal;font-weight:600}
+.note{font-size:.9rem;color:var(--muted);margin-top:20px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+figure{position:relative;border-radius:10px;overflow:hidden;background:var(--beige)}
+figure.big{grid-column:span 2;grid-row:span 2}.wide{grid-column:span 2}
+figcaption{position:absolute;left:12px;bottom:12px;background:var(--ivory);padding:3px 12px;border-radius:4px;font-size:.92rem}
+figure.empty{display:grid;place-items:center;text-align:center;border:1px dashed var(--gold);padding:20px}
+dl{margin:28px 0}dl>div{display:grid;grid-template-columns:130px 1fr;gap:12px;border-top:1px solid var(--line);padding:12px 0}dt{font-weight:600}
+.map{margin-top:48px;height:280px;border-radius:10px;background:var(--grey);border:1px dashed #aab5b3;display:grid;place-content:center;text-align:center;gap:10px;padding:20px}
+footer{background:var(--deep);color:#dbe6e5;padding:56px 0 28px}
+footer a{color:#fff;text-decoration:none;display:block}footer a:hover{text-decoration:underline}footer .logo{color:#fff;margin-bottom:12px}footer h3{color:#fff;margin-bottom:10px}
+.copy{border-top:1px solid #35606a;margin-top:36px;padding-top:20px;font-size:.9rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#1f7a55;color:#fff;border-radius:40px;padding:12px 20px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+@media(max-width:1140px){
+#menu{display:block}
+nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--ivory);flex-direction:column;padding:16px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+@media(max-width:680px){header .btn{display:none}}
+@media(max-width:1020px){
+.four{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.split,.hero .split{grid-template-columns:1fr;gap:40px}}
+@media(max-width:680px){
+section{padding:64px 0}.hero{padding-top:36px}.four,.three,.why,form{grid-template-columns:1fr}
+.photo,.hero .photo{height:360px}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}footer{padding-bottom:90px}
+dl>div{grid-template-columns:1fr;gap:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+#contact .split .map{margin:0;height:420px}
+@media(max-width:680px){#contact .split .map{height:280px}}
+/* Motion */
+main{overflow-x:clip}
+.btn{transition:background .2s,color .2s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(30,60,65,.18)}
+.btn:active{transform:none}
+.card svg{transition:translate .25s}
+.card:hover{border-color:#b5cac8}
+.card:hover svg{translate:0 -3px}
+@media screen and (prefers-reduced-motion:no-preference){
+.anim .reveal{opacity:0;translate:var(--x,0px) var(--y,28px);transition:opacity .8s ease var(--d,0s),translate .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),scale .8s ease var(--d,0s),transform .25s,box-shadow .25s,border-color .25s}
+.anim .reveal.above{--y:-24px}
+.anim .reveal.left{--x:-48px;--y:0px}
+.anim .reveal.right{--x:48px;--y:0px}
+.anim .reveal.fade{--y:0px}
+.anim figure.reveal{scale:.96}
+.anim .reveal.in,.anim .reveal:focus-within{opacity:1;translate:none;scale:1}
+}
+@media(prefers-reduced-motion:reduce){.btn:hover,.card:hover{transform:none}.card:hover svg{translate:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home"><svg viewBox="0 0 32 32" fill="none" stroke="#1e5c64" stroke-width="2"><path d="M10 4C5 4 3 8 4 13s3 6 4 11 2 5 3.500 4S13 20 16 20s3 7 4.500 8 2.500 1 3.500-4 3-6 4-11-1-9-6-9c-2.500 0-4 2-6 2s-3.500-2-6-2Z"/></svg>Ivory Dental Clinic</a>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#treatments">Treatments</a><a href="#doctors">Our Doctors</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap split">
+<div>
+<h1>Your Smile Deserves the Best Care.</h1>
+<p>Professional dental care with a gentle approach. We are committed to keeping your smile healthy, confident and beautiful.</p>
+<div class="actions"><a class="btn" href="#treatments">Explore Treatments</a></div>
+<p class="trust">Patient-focused care | Modern dental facilities</p>
+</div>
+<div class="photo"><img data-id="1777331903190-341a3dd0441b" data-w="1200" alt="Dentist talking with a patient in a bright surgery" fetchpriority="high"></div>
+</div></section>
+
+<section class="grey" id="about"><div class="wrap split">
+<div class="photo"><img data-id="1629909613654-28e377c37b09" data-w="1000" alt="Dental treatment room with chair and equipment" loading="lazy"></div>
+<div>
+<h2>Dentistry that takes its time</h2>
+<p class="lead">We believe good care starts with listening. Before any treatment, your dentist explains what they see, what your options are and what each one costs, so you can decide without pressure.</p>
+<ul class="facts">
+<li><b>Experience</b>[Number] years of caring for families and individuals.</li>
+<li><b>Patient comfort</b>Unhurried appointments, gentle techniques and breaks whenever you need one.</li>
+<li><b>Quality treatment</b>Careful diagnosis, dependable materials and follow-up after your visit.</li>
+</ul>
+</div>
+</div></section>
+
+<section id="treatments"><div class="wrap">
+<div class="head"><h2>Our Dental Treatments</h2><p class="lead">Care for every stage of life, from a child’s first check-up to restoring a full smile.</p></div>
+<div class="grid four" id="services"></div>
+</div></section>
+
+<section class="beige" id="why"><div class="wrap">
+<div class="head"><h2>Why Choose Us</h2></div>
+<div class="why" id="reasons"></div>
+</div></section>
+
+<section id="doctors"><div class="wrap">
+<div class="head"><h2>Meet Our Dentists</h2><p class="lead">The people who will look after you.</p></div>
+<div class="grid three" id="team"></div>
+<p class="note">Profiles and stock photographs are placeholders.</p>
+</div></section>
+
+<section class="grey"><div class="wrap">
+<div class="head"><h2>What Patients Say</h2></div>
+<div class="grid three" id="reviews"></div>
+<p class="note">Sample testimonials for layout only. These are not real or verified reviews.</p>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="head"><h2>Inside the Clinic</h2></div>
+<div class="gallery" id="photos"></div>
+<p class="note">Illustrative stock photography.</p>
+</div></section>
+
+<section class="beige" id="contact"><div class="wrap">
+<div class="split" style="align-items:start">
+<div>
+<h2>Visit or contact us</h2>
+<dl>
+<div><dt>Address</dt><dd>[Building and street], [Area], [City – PIN code]</dd></div>
+<div><dt>Phone</dt><dd><a data-tel href="#">+91 00000 00000</a></dd></div>
+<div><dt>Email</dt><dd><a data-mail href="#">hello@example.com</a></dd></div>
+<div><dt>Opening hours</dt><dd>Monday to Saturday, 9:00 am – 7:00 pm<br>Sunday closed</dd></div>
+</dl>
+<div class="actions"><a class="btn" data-wa href="#" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn alt" data-tel href="#">Call the clinic</a></div>
+</div>
+<!-- Replace this block with the iframe from Google Maps > Share > Embed a map -->
+<div class="map"><h3>Google Maps location</h3><p>Map placeholder for the clinic address</p><a href="https://maps.google.com" target="_blank" rel="noopener">Open Google Maps</a></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="grid three">
+<div><span class="logo">Ivory Dental Clinic</span><p>Gentle, professional dentistry for the whole family.</p></div>
+<div><h3>Explore</h3><a href="#about">About Us</a><a href="#treatments">Treatments</a><a href="#doctors">Our Doctors</a></div>
+<div><h3>Follow us</h3><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></div>
+</div>
+<p class="copy">© <span id="year"></span> Ivory Dental Clinic. All rights reserved.</p>
+</div></footer>
+<a class="wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+// Edit contact details here (digits only for the number)
+const PHONE="910000000000", EMAIL="hello@example.com";
+const $=id=>document.getElementById(id), all=s=>document.querySelectorAll(s);
+const img=(id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=70&w=${w}`;
+const tooth='M7 3C3 3 3 8 5 13s1 8 3 8 1-6 4-6 2 6 4 6 1-3 3-8 2-10-2-10c-2 0-3 1-5 1S9 3 7 3Z';
+const services=[
+['General Dentistry','Check-ups, fillings and preventive care.','Includes an oral examination, X-rays where needed and advice on daily care.',tooth],
+['Teeth Cleaning & Whitening','Remove build-up and brighten your smile.','Scaling and polishing, with whitening after we check your teeth and gums are suitable.',tooth+'M20 2v4M18 4h4'],
+['Root Canal Treatment','Relieve pain and save an infected tooth.','Done under local anaesthetic; a crown is often advised afterwards.','M7 3C3 3 3 8 5 13s1 8 3 8 1-6 4-6 2 6 4 6 1-3 3-8 2-10-2-10H7M9 7l1 9M15 7l-1 9'],
+['Dental Implants','A fixed, natural-looking replacement for missing teeth.','Planned in stages, after assessing your bone and general health.','M7 3h10l-2 5H9ZM10 8v11l2 2 2-2V8M8 12h8M8 16h8'],
+['Braces & Orthodontics','Straighten teeth and improve your bite.','Metal, ceramic and clear aligner options for children and adults.','M2 12h20M4 8h4v8H4zM10 8h4v8h-4zM16 8h4v8h-4z'],
+['Cosmetic Dentistry','Refine colour, shape and balance.','Veneers, bonding and smile design, planned with you beforehand.','M12 3l2.5 6.500L21 12l-6.500 2.500L12 21l-2.5-6.500L3 12l6.5-2.5Z'],
+['Tooth Extraction','Careful removal when a tooth cannot be saved.','Includes wisdom teeth assessment and clear aftercare instructions.',tooth+'M9 9l6 6M15 9l-6 6'],
+['Pediatric Dentistry','Patient, friendly care for children.','Check-ups, sealants and fluoride, at a pace your child is comfortable with.','M12 2a10 10 0 100 20 10 10 0 000-20M8 14q4 4 8 0M9 9h.01M15 9h.01']];
+$('services').innerHTML=services.map(([n,d,m,p])=>`<article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg><h3>${n}</h3><p>${d}</p><details><summary>Learn more</summary><p>${m}</p></details></article>`).join('');
+$('reasons').innerHTML=[['Experienced Dental Professionals','General and specialist care under one roof.'],['Comfortable Treatment Experience','A calm setting and a gentle hand, especially for nervous patients.'],['Modern Dental Equipment','Digital tools that support accurate diagnosis.'],['Personalised Treatment Plans','Options and costs explained before we begin.'],['Hygiene and Patient Safety','Sterilised instruments and fresh barriers for every patient.'],['Friendly Patient Support','Help with booking, questions and aftercare.']].map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');
+$('team').innerHTML=[['1638202993928-7267aad84c31','Prosthodontics and Implants'],['1622253692010-333f2da6031d','Orthodontics'],['1758691463582-11aea602cd4a','General and Pediatric Dentistry']].map(([i,s])=>`<article class="card doc"><div class="pic"><img src="${img(i,700)}" alt="Placeholder dentist portrait" loading="lazy"></div><div><h3>Dr. [Name]</h3><p>[Qualifications]</p><p><b>${s}</b></p></div></article>`).join('');
+$('reviews').innerHTML=[['A','The dentist explained each step clearly and I never felt rushed.'],['B','The clinic was spotless and the staff made booking very easy.'],['C','My child was nervous, but the team was patient and kind throughout.']].map(([n,t])=>`<blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“${t}”</p><cite>Sample Patient ${n}</cite></blockquote>`).join('');
+const fig=(c,i,t)=>`<figure class="${c}"><img src="${img(i,900)}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`;
+$('photos').innerHTML=fig('big','1728342057953-94bfad8f0e7e','Treatment room')+fig('','1606811971618-4486d14f3f99','Instruments')+'<figure class="empty">Reception<br>Add your own photograph</figure>'+fig('wide','1598256989800-fe5f95da9787','Clinic interior')+fig('wide','1588776814546-daab30f310ce','In treatment')+fig('wide','1698749778813-ad5f2814e50f','Equipment');
+all('img[data-id]').forEach(e=>e.src=img(e.dataset.id,e.dataset.w));
+all('[data-tel]').forEach(a=>a.href='tel:+'+PHONE);
+all('[data-mail]').forEach(a=>a.href='mailto:'+EMAIL);
+const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+all('[data-wa]').forEach(a=>a.href=wa('Hello, I have a question about the clinic.'));
+const now=new Date();$('year').textContent=now.getFullYear();
+const close=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)};
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+all('nav a').forEach(a=>a.onclick=close);
+
+// Scroll reveal: plays on entry, resets once fully out of view
+if('IntersectionObserver' in window){
+const io=new IntersectionObserver(entries=>{let n=0;
+entries.forEach(({target:t,isIntersecting:v,intersectionRatio:r,boundingClientRect:b})=>{
+if(v&&r>=.1){if(!t.classList.contains('in')){t.style.setProperty('--d',Math.min(n++,5)*110+'ms');t.classList.add('in')}}
+else if(!v){t.classList.remove('in');t.classList.toggle('above',b.top<0)}
+})},{threshold:[0,.12]});
+[['.hero h1,.hero p,.hero .actions'],['#about .photo','left'],['#about .split>div:last-child','right'],['.head,#services>*,#reasons>*,#team>*,#reviews>*,#photos>*,.map'],['#contact .split>*','fade']]
+.forEach(([selector,type])=>all(selector).forEach(el=>{el.classList.add('reveal');if(type)el.classList.add(type);io.observe(el)}));
+document.documentElement.classList.add('anim');
+}
+</script>
+</body>
+</html>
